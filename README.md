@@ -1,3 +1,4 @@
+Contributed with my team to develop
 # 🎓 School Management System
 
 This is a full-featured school management system built using **ASP.NET Core MVC** and **Entity Framework Core**, designed for educational institutions to manage their academic operations efficiently. It allows role-based access for administrators, teachers, and students, with complete tracking of courses, classes, enrollments, exams, and student performance.
